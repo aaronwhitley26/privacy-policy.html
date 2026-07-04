@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Privacy Policy - Resume The Optimizer</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 0 20px;
+            color: #222;
+        }
+        h1, h2, h3 {
+            color: #111;
+        }
+        h1 {
+            margin-bottom: 10px;
+        }
+        .section {
+            margin-bottom: 30px;
+        }
+        footer {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Privacy Policy for Resume The Optimizer</h1>
+<p><strong>Last Updated:</strong> July 4, 2026<br>
+<strong>Developer:</strong> Aaron<br>
+<strong>Contact:</strong> aaronwhitley26@yahoo.com</p>
+
+<div class="section">
+    <h2>1. Introduction</h2>
+    <p>Resume The Optimizer (“the App”) helps users improve and refine their resumes using advanced text‑processing and AI‑powered suggestions. This Privacy Policy explains what information we collect, how it is used, and how it is protected. By using the App, you agree to this policy.</p>
+</div>
+
+<div class="section">
+    <h2>2. Information We Collect</h2>
+
+    <h3>2.1 Resume Content</h3>
+    <p>Any resume text or documents you upload, paste, or edit within the App are processed <strong>locally on your device</strong> unless you choose to save or export them. We do not automatically transmit or store your resume content on external servers.</p>
+
+    <h3>2.2 AI Processing</h3>
+    <p>The App uses AI features to provide suggestions, improvements, and keyword optimization. AI processing may occur:</p>
+    <ul>
+        <li>Locally on your device, or</li>
+        <li>Through secure cloud‑based AI services, depending on the feature used.</li>
+    </ul>
+    <p>If cloud‑based AI is used, your resume text may be temporarily transmitted to a secure AI processing service solely for generating suggestions. The App does <strong>not</strong> store this data after processing, and it is not used to train external AI models.</p>
+
+    <h3>2.3 Diagnostic & Usage Data</h3>
+    <p>To improve performance, the App may collect crash reports, error logs, and basic usage analytics. This data does <strong>not</strong> include resume content or personal identifiers.</p>
+
+    <h3>2.4 No Automatic Personal Data Collection</h3>
+    <p>The App does not automatically collect your name, email, phone number, address, contacts, location, or financial information. Any personal information inside your resume is treated as user‑provided content.</p>
+</div>
+
+<div class="section">
+    <h2>3. How We Use Your Information</h2>
+    <p>We use collected information to:</p>
+    <ul>
+        <li>Provide resume optimization and AI features</li>
+        <li>Improve reliability and performance</li>
+        <li>Fix bugs and enhance user experience</li>
+        <li>Maintain security</li>
+    </ul>
+    <p>We do <strong>not</strong> sell, rent, or share your personal information.</p>
+</div>
+
+<div class="section">
+    <h2>4. Data Storage & Security</h2>
+
+    <h3>4.1 Local Processing</h3>
+    <p>Resume content is processed on your device unless you choose cloud‑based features.</p>
+
+    <h3>4.2 Cloud Processing (AI Features)</h3>
+    <p>Some AI features may require secure cloud processing. When this occurs:</p>
+    <ul>
+        <li>Data is encrypted during transmission</li>
+        <li>Data is not stored after processing</li>
+        <li>Data is not used to train external AI models</li>
+    </ul>
+
+    <h3>4.3 Security Measures</h3>
+    <p>We use reasonable safeguards including encryption, secure communication protocols, and access controls.</p>
+</div>
+
+<div class="section">
+    <h2>5. Third‑Party Services</h2>
+    <p>The App may use trusted third‑party services for AI processing, analytics, and error reporting. These services may receive anonymized data but never resume content unless required for a feature you choose.</p>
+</div>
+
+<div class="section">
+    <h2>6. Children’s Privacy</h2>
+    <p>The App is not intended for children under 13. We do not knowingly collect data from children. If we learn that such data has been collected, we will delete it promptly.</p>
+</div>
+
+<div class="section">
+    <h2>7. Your Rights</h2>
+    <p>You may request access, correction, deletion, or opt‑out of analytics. Contact us at the email above to exercise these rights.</p>
+</div>
+
+<div class="section">
+    <h2>8. Contact</h2>
+    <p>For questions or requests, contact:<br>
+    <strong>Email:</strong> aaronwhitley26@yahoo.com<br>
+    <strong>Developer:</strong> Aaron<br>
+    <strong>App:</strong> Resume The Optimizer</p>
+</div>
+
+<div class="section">
+    <h2>9. Updates</h2>
+    <p>We may update this policy. Continued use of the App means you accept the updated version.</p>
+</div>
+
+<footer>
+    <p>© 2026 Resume The Optimizer</p>
+</footer>
+
+</body>
+</html>
